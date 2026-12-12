@@ -19,7 +19,7 @@ function pre_defconfig_cmds() {
 			${ROOT_DIR}/${KERNEL_DIR}/../common_drivers/arch/arm64/configs/amlogic_common.defconfig \
 			${ROOT_DIR}/${KERNEL_DIR}/../common_drivers/arch/arm64/configs/amlogic_g12.fragment \
 			${ROOT_DIR}/${KERNEL_DIR}/../common_drivers/arch/arm64/configs/amlogic_gxl.fragment \
-			${ROOT_DIR}/${KERNEL_DIR}/../common_drivers/arch/arm64/configs/beast_defconfig \
+			${ROOT_DIR}/${KERNEL_DIR}/../common_drivers/arch/arm64/configs/once_defconfig \
 			${temp_file}
 
 	rm ${temp_file}
