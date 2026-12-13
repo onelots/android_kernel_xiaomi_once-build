@@ -39,6 +39,8 @@ ONCE_MODULES = [
     "drivers/media/v4l2-core/v4l2-fwnode.ko",
     "drivers/net/mdio/mdio-mux.ko",
     "drivers/net/pcs/pcs_xpcs.ko",
+    "drivers/net/wireless/broadcom/brcm80211/brcmfmac/brcmfmac.ko",
+    "drivers/net/wireless/broadcom/brcm80211/brcmutil/brcmutil.ko",
     "drivers/regulator/gpio-regulator.ko",
     "fs/ntfs3/ntfs3.ko",
     "net/mac80211/mac80211.ko",
